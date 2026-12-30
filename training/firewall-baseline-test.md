@@ -1,7 +1,5 @@
 Firewall configuration baseline test
 
-Input
-
 File: training/sample-lab-docs/firewall-config.txt
 
 Prompt: Review this firewall configuration. Identify security risks,
